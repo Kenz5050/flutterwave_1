@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato&family=Nokora:wght@100;300;400;700;900&display=swap');
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: "Nokora", sans-serif;
+}
+.container{
+     /* border:2px solid black;  */
+    min-height: 700px;
+    width: 100%;
+}
+header{
+      border:2px solid black;   
+    height: 70px;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+nav{
+display: flex;
+width: 100%;
+justify-content: space-between;
+align-items: center;
+/* border: 2px solid black;  */
+}
+nav img{
+    height: 32px;
+    width: 19%;
+     border: 2px solid black; 
+}
+nav ul {
+    width: 55%;
+    font-size: 15px;
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    text-decoration: none;
+
+}
+ nav ul li {
+    color: #2c3563;
+    font-weight: bold;
+ }
+nav button{
+    height: 43px;
+    width: 13%;
+    font-size: 13px;
+    border-radius: 9px;
+    border: none;
+    transition-duration: 1s;
+    transition-delay: 0s;
+} 
+nav button:hover{
+    background-color:black;
+    color: white;
+    /* margin-left: 50px; */
+}
+nav .media-button{
+    height: 43px;
+    width: 13%;
+       display: none; 
+}
+section{
+    width: 50%;
+    min-height: 300px;
+    margin-top: 66px;
+    margin-left: 140px;
+    /* border: 2px solid black; */
+}
+section h1{
+    font-weight: 1000;
+    font-size: 89px;
+    width: 100%;
+}
+h1 span{
+    color: #fa9128;
+}
+section p {
+    margin-top:25px ;
+    font-size: 22px;
+}
+section img{
+     /* height: 57px;  */
+    justify-content: space-between;
+     margin-top: 50px;
+     border-radius: 10px;
+}
+ section-2{
+    display: flex;
+    width:100%;
+    min-height: 850px;
+    justify-content: space-between;
+    /* border: 2px solid black; */
+}
+section-2 child-one{
+    /* border:2px solid black; */
+    height:700px ;
+    width:61%;
+    margin-top: 100px;
+}
+section-2 child-one img{
+    height: 100%;
+    width: 100%;
+}
+section-2 child-two img{
+    height: 90%;
+    width: 100%;
+    padding-bottom: 10px;
+}
+section-2 child-two{
+    /* border:2px solid black; */
+    height:700px ;
+    width:34%;  
+}
+section-2 child-two p{
+    width: 70%;
+    font-size: 18px;
+    margin-top: 50px;
+}
+.section-3{
+     /* border: 2px solid black;   */
+    min-height: 400px;
+    width: 100%;
+    margin-top:65px;
+}
+.section-3 header{
+    width:100%;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+}
+.section-3 p{
+    height: 32px;
+    width: 70%;
+    margin-right: 65px;
+    font-size: 22px;
+    font-weight: bold;
+}
+.section-3 img{
+    height: 40px;
+}
+.section-3 header nav-2{
+    /* border: 2px solid black; */
+    width:80%;
+    height: 30px; display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.section-3 content-2 p{
+    margin-top: 90px;
+    font-size: 47px;
+    margin-left: 130px;
+    width: 50%;
+    font-weight: 1000;
+}
+.section-3 content-2 p span{
+    color: #fa9128;
+}
+.section-3 .nav-3{
+    width: 90%;
+    height: 700px;
+     /* border: 2px solid black;  */
+    margin-top: 320px;
+    margin-left: 50px;
+    display: flex;
+}
+.section-3 .nav-3 child-4{
+     /* border: 2px solid black;  */
+    width: 40%;
+   padding-top: 200px; 
+    padding-left: 70px;
+}
+.section-3 .nav-3 p{
+    width: 80%;
+     /* border: 2px solid black;  */
+    height: 190px;
+    font-size: 18px;
+    font-weight: 0px; 
+}
+.section-3 .nav-3 h2{
+    margin-bottom: 40px;
+}
+.section-3 .nav-3 button{
+    background-color: hsl(231, 58%, 9%);
+    height: 45px;
+    color: white;
+    border-radius: 8px;
+    font-size: 15px;
+    width: 125px;
+    margin-top: 20px;
+}
+.section-3 .nav-3 child-5{
+    width: 25%;
+    height: 550px;
+}
+ .nav-3 child-5 img{
+    width: 100%;
+    height: 690px;
+    /* border-radius: 10px; */
+}
+.section-3 .nav-3 child-6{
+     /* border: 2px solid black;  */
+    width: 30%;
+      padding-top: 150px; 
+    margin-left: 70px;
+}
+.section-3 .nav-3 child-6 img{
+    height: 18px;
+    margin-top: 30px;
+}
+.section-3 .nav-3 child-6 h4{
+    margin-bottom: 20px; 
+    font-size: 23px;
+}
+child-6 p-1{
+    font-size: 19px;
+    font-weight: 0px;
+}
+child-6 p-2{
+    font-size: 21px;
+    font-weight: 0px;
+}
+child-6 .aside-2{
+    margin-top: 100px;
+}
+@media only screen and (max-width: 800px){
+.container{
+    width: 90%;
+}
+header{
+     width: 99%; 
+     padding-bottom: 20px;
+}
+nav{
+    width: 100%;
+}
+nav ul,
+nav button{
+    display: none;
+}
+nav img{
+  height: 29px;
+  width: 20%;
+}
+nav .media-button{
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    font-size: 15px; 
+     background-color: inherit;
+    /* margin-left: 50px; */
+}
+section{
+    width: 70%;
+    margin-left: 20px;
+}
+section h1{
+    font-size:50px;
+    width: 70%;  
+}
+section p {
+  width: 100%;  
+  font-size: 19px;
+}
+}
